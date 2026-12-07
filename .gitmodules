@@ -1,0 +1,5 @@
+[submodule "trading"]
+	path = trading
+	url = git@github.com:volucarp/hkrnk-trading.git
+	branch = main
+	ignore = all
